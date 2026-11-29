@@ -12,7 +12,7 @@ Plugins for Final Fantasy XIV via [Dalamud](https://github.com/goatcorp/Dalamud)
 2. Under **Custom Plugin Repositories**, paste this URL, tick **Enabled**, then click **+** and **Save and Close**:
 
    ```
-   https://raw.githubusercontent.com/akzios/dalamud-plugins/main/pluginmaster.json
+   https://raw.githubusercontent.com/akzios/ffxiv-plugins/main/pluginmaster.json
    ```
 
 3. Type `/xlplugins`, search for the plugin, and click **Install**. Updates arrive through the normal plugin installer.
