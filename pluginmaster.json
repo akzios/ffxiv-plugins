@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "Author": "Foresight",
+    "Name": "Foresight",
+    "InternalName": "Foresight",
+    "AssemblyVersion": "1.0.0.0",
+    "Description": "Raid intelligence & learning companion for FFXIV: smart, role-aware callouts, arena guidance for safe zones and AoEs, mechanic timelines with countdowns, debuff explanations, mitigation reminders, and post-pull death and wipe analysis. A learning tool with no gameplay automation.",
+    "Punchline": "Understand the fight. No automation.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "boss",
+      "mechanics",
+      "pve",
+      "raids",
+      "trials",
+      "callouts",
+      "learning"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadPriority": 0,
+    "AcceptsFeedback": false,
+    "RepoUrl": "https://github.com/akzios/ffxiv-plugins",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "LastUpdate": 1795927952,
+    "DownloadLinkInstall": "https://github.com/akzios/ffxiv-plugins/releases/download/foresight-v1.0.0/Foresight.zip",
+    "DownloadLinkUpdate": "https://github.com/akzios/ffxiv-plugins/releases/download/foresight-v1.0.0/Foresight.zip",
+    "DownloadLinkTesting": "https://github.com/akzios/ffxiv-plugins/releases/download/foresight-v1.0.0/Foresight.zip",
+    "IconUrl": "https://raw.githubusercontent.com/akzios/ffxiv-plugins/main/images/foresight/icon.png"
+  }
+]
