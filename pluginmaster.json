@@ -33,9 +33,9 @@
     "Author": "Akzios",
     "Name": "Flux",
     "InternalName": "Flux",
-    "AssemblyVersion": "0.1.0.0",
-    "Description": "A rotation coach for FFXIV: Flux works out the next action of your rotation and shows it on your hotbars and on an action timeline of what you pressed and what comes next, for every combat job. A learning tool with no gameplay automation: it never presses buttons, targets or moves for you.",
-    "Punchline": "Master the flow of combat. No automation.",
+    "AssemblyVersion": "1.0.0.0",
+    "Description": "A rotation coach for FFXIV: Flux works out the next action of your rotation and shows it on your hotbars and on an action timeline of what you pressed and what comes next, for every combat job.",
+    "Punchline": "Master the flow of combat.",
     "ApplicableVersion": "any",
     "Tags": [
       "combat",
@@ -52,10 +52,10 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1796021161,
-    "DownloadLinkInstall": "https://github.com/akzios/ffxiv-plugins/releases/download/flux-v0.1.0/Flux.zip",
-    "DownloadLinkUpdate": "https://github.com/akzios/ffxiv-plugins/releases/download/flux-v0.1.0/Flux.zip",
-    "DownloadLinkTesting": "https://github.com/akzios/ffxiv-plugins/releases/download/flux-v0.1.0/Flux.zip",
+    "LastUpdate": 1796021987,
+    "DownloadLinkInstall": "https://github.com/akzios/ffxiv-plugins/releases/download/flux-v1.0.0/Flux.zip",
+    "DownloadLinkUpdate": "https://github.com/akzios/ffxiv-plugins/releases/download/flux-v1.0.0/Flux.zip",
+    "DownloadLinkTesting": "https://github.com/akzios/ffxiv-plugins/releases/download/flux-v1.0.0/Flux.zip",
     "IconUrl": "https://raw.githubusercontent.com/akzios/ffxiv-plugins/main/images/flux/icon.png"
   }
 ]
