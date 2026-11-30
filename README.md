@@ -5,6 +5,7 @@ Plugins for Final Fantasy XIV via [Dalamud](https://github.com/goatcorp/Dalamud)
 | Plugin | What it does |
 |---|---|
 | **Foresight** | Raid intelligence and learning companion: an arena radar, callouts, upcoming mechanics, death recap, and pull review. A learning tool with no gameplay automation. |
+| **Flux** | Rotation coach: highlights the next action on your hotbars, shows an action timeline of what you pressed and what comes next, and grades each pull. A learning tool with no gameplay automation. |
 
 ## Install
 
