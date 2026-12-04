@@ -5,6 +5,7 @@ Plugins for Final Fantasy XIV via [Dalamud](https://github.com/goatcorp/Dalamud)
 | Plugin | What it does |
 |---|---|
 | **Foresight** | Raid intelligence and learning companion: an arena radar, callouts, upcoming mechanics, death recap, and pull review. A learning tool with no gameplay automation. |
+| **Prospect** | Know what you own and what it's worth: every item across your characters and retainers, priced on your data center, with retainers, market, finances, voyages and opportunities. Optional automation for the summoning bell, market buys and flips, each off until you switch it on. |
 
 ## Install
 
