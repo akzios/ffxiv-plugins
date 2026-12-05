@@ -33,7 +33,7 @@
     "Author": "Akzios",
     "Name": "Foresight",
     "InternalName": "Foresight",
-    "AssemblyVersion": "1.5.3.0",
+    "AssemblyVersion": "1.5.4.0",
     "Description": "Raid intelligence & learning companion for FFXIV: smart, role-aware callouts, arena guidance for safe zones and AoEs, mechanic timelines with countdowns, debuff explanations, and a rotation coach that shows your next action on the hotbars and an action timeline. Every pull is reviewed: how far you got, who died to what, and how your rotation went, with a replay to rewatch.",
     "Punchline": "Understand the fight and your rotation.",
     "ApplicableVersion": "any",
@@ -55,10 +55,10 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1796455109,
-    "DownloadLinkInstall": "https://github.com/akzios/ffxiv-plugins/releases/download/foresight-v1.5.3/Foresight.zip",
-    "DownloadLinkUpdate": "https://github.com/akzios/ffxiv-plugins/releases/download/foresight-v1.5.3/Foresight.zip",
-    "DownloadLinkTesting": "https://github.com/akzios/ffxiv-plugins/releases/download/foresight-v1.5.3/Foresight.zip",
+    "LastUpdate": 1796458912,
+    "DownloadLinkInstall": "https://github.com/akzios/ffxiv-plugins/releases/download/foresight-v1.5.4/Foresight.zip",
+    "DownloadLinkUpdate": "https://github.com/akzios/ffxiv-plugins/releases/download/foresight-v1.5.4/Foresight.zip",
+    "DownloadLinkTesting": "https://github.com/akzios/ffxiv-plugins/releases/download/foresight-v1.5.4/Foresight.zip",
     "IconUrl": "https://raw.githubusercontent.com/akzios/ffxiv-plugins/main/images/foresight/icon.png"
   }
 ]
