@@ -1,36 +1,6 @@
 [
   {
     "Author": "Akzios",
-    "Name": "Prospect",
-    "InternalName": "Prospect",
-    "AssemblyVersion": "1.0.14.0",
-    "Description": "Resource intelligence for FFXIV: everything you own across characters and retainers, what it is worth, and how sure that number is. Organizes and declutters your storage, lists, reprices and sells, runs ventures and your free company's submarines, and finds opportunities across the market. It acts when you start something, or on its own only for what you switch on.",
-    "Punchline": "Know what you own and what it's worth.",
-    "ApplicableVersion": "any",
-    "Tags": [
-      "inventory",
-      "market",
-      "retainers",
-      "gil",
-      "finance",
-      "submarines",
-      "automation"
-    ],
-    "DalamudApiLevel": 15,
-    "LoadPriority": 0,
-    "AcceptsFeedback": false,
-    "RepoUrl": "https://github.com/akzios/ffxiv-plugins",
-    "IsHide": false,
-    "IsTestingExclusive": false,
-    "DownloadCount": 0,
-    "LastUpdate": 1796499221,
-    "DownloadLinkInstall": "https://github.com/akzios/ffxiv-plugins/releases/download/prospect-v1.0.14/Prospect.zip",
-    "DownloadLinkUpdate": "https://github.com/akzios/ffxiv-plugins/releases/download/prospect-v1.0.14/Prospect.zip",
-    "DownloadLinkTesting": "https://github.com/akzios/ffxiv-plugins/releases/download/prospect-v1.0.14/Prospect.zip",
-    "IconUrl": "https://raw.githubusercontent.com/akzios/ffxiv-plugins/main/images/prospect/icon.png"
-  },
-  {
-    "Author": "Akzios",
     "Name": "Foresight",
     "InternalName": "Foresight",
     "AssemblyVersion": "1.6.2.0",
@@ -60,5 +30,35 @@
     "DownloadLinkUpdate": "https://github.com/akzios/ffxiv-plugins/releases/download/foresight-v1.6.2/Foresight.zip",
     "DownloadLinkTesting": "https://github.com/akzios/ffxiv-plugins/releases/download/foresight-v1.6.2/Foresight.zip",
     "IconUrl": "https://raw.githubusercontent.com/akzios/ffxiv-plugins/main/images/foresight/icon.png"
+  },
+  {
+    "Author": "Akzios",
+    "Name": "Prospect",
+    "InternalName": "Prospect",
+    "AssemblyVersion": "1.0.15.0",
+    "Description": "Resource intelligence for FFXIV: everything you own across characters and retainers, what it is worth, and how sure that number is. Organizes and declutters your storage, lists, reprices and sells, runs ventures and your free company's submarines, and finds opportunities across the market. It acts when you start something, or on its own only for what you switch on.",
+    "Punchline": "Know what you own and what it's worth.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "inventory",
+      "market",
+      "retainers",
+      "gil",
+      "finance",
+      "submarines",
+      "automation"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadPriority": 0,
+    "AcceptsFeedback": false,
+    "RepoUrl": "https://github.com/akzios/ffxiv-plugins",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "LastUpdate": 1796499710,
+    "DownloadLinkInstall": "https://github.com/akzios/ffxiv-plugins/releases/download/prospect-v1.0.15/Prospect.zip",
+    "DownloadLinkUpdate": "https://github.com/akzios/ffxiv-plugins/releases/download/prospect-v1.0.15/Prospect.zip",
+    "DownloadLinkTesting": "https://github.com/akzios/ffxiv-plugins/releases/download/prospect-v1.0.15/Prospect.zip",
+    "IconUrl": "https://raw.githubusercontent.com/akzios/ffxiv-plugins/main/images/prospect/icon.png"
   }
 ]
