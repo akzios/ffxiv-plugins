@@ -65,8 +65,7 @@
     "Author": "Akzios",
     "Name": "Horizon",
     "InternalName": "Horizon",
-    "AssemblyVersion": "0.9.0.0",
-    "TestingAssemblyVersion": "0.9.0.0",
+    "AssemblyVersion": "1.0.0.0",
     "Description": "Your character's story and what's next: progress through the story, jobs, duties and quests; every collection with how to get what's missing; a weekly planner for your resets; goals with step-by-step guides; and a Chronicle of your adventure from the day you install it, each entry marked with how Horizon knows its date. It reads and records, never plays for you, and keeps everything on your PC (Lodestone and FF Logs imports are opt-in).",
     "Punchline": "Your adventure, remembered.",
     "ApplicableVersion": "any",
@@ -82,12 +81,12 @@
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/akzios/ffxiv-plugins",
     "IsHide": false,
-    "IsTestingExclusive": true,
+    "IsTestingExclusive": false,
     "DownloadCount": 0,
-    "LastUpdate": 1796668101,
-    "DownloadLinkInstall": "https://github.com/akzios/ffxiv-plugins/releases/download/horizon-v0.9.0/Horizon.zip",
-    "DownloadLinkUpdate": "https://github.com/akzios/ffxiv-plugins/releases/download/horizon-v0.9.0/Horizon.zip",
-    "DownloadLinkTesting": "https://github.com/akzios/ffxiv-plugins/releases/download/horizon-v0.9.0/Horizon.zip",
+    "LastUpdate": 1796668713,
+    "DownloadLinkInstall": "https://github.com/akzios/ffxiv-plugins/releases/download/horizon-v1.0.0/Horizon.zip",
+    "DownloadLinkUpdate": "https://github.com/akzios/ffxiv-plugins/releases/download/horizon-v1.0.0/Horizon.zip",
+    "DownloadLinkTesting": "https://github.com/akzios/ffxiv-plugins/releases/download/horizon-v1.0.0/Horizon.zip",
     "IconUrl": "https://raw.githubusercontent.com/akzios/ffxiv-plugins/main/images/horizon/icon.png"
   }
 ]
