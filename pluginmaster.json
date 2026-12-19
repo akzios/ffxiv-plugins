@@ -29,32 +29,6 @@
   },
   {
     "Author": "Akzios",
-    "Name": "Relay",
-    "InternalName": "Relay",
-    "AssemblyVersion": "1.0.1.0",
-    "Description": "Relay is the in-game chat window, rebuilt in the Prism look with Discord beside it. Based on Chat 2 (by Infi and Anna).\n\n- Tabs, filters, colours and fonts as in Chat 2; your Chat 2 settings are imported on first start\n- Tell suggestions as you type /t\n- A Discord tab with your direct messages and channels: history, formatting, pictures, emotes, reactions and replies\n- Notifications for tells, mentions and Discord messages, with Reply\n- Any tab can be split into its own window",
-    "Punchline": "Your chat, in one place.",
-    "ApplicableVersion": "any",
-    "Tags": [
-      "Chat",
-      "UI",
-      "Discord"
-    ],
-    "DalamudApiLevel": 15,
-    "LoadPriority": 0,
-    "AcceptsFeedback": false,
-    "RepoUrl": "https://github.com/akzios/ffxiv-plugins",
-    "IsHide": false,
-    "IsTestingExclusive": false,
-    "DownloadCount": 0,
-    "LastUpdate": 1796844396,
-    "DownloadLinkInstall": "https://github.com/akzios/ffxiv-plugins/releases/download/relay-v1.0.1/Relay.zip",
-    "DownloadLinkUpdate": "https://github.com/akzios/ffxiv-plugins/releases/download/relay-v1.0.1/Relay.zip",
-    "DownloadLinkTesting": "https://github.com/akzios/ffxiv-plugins/releases/download/relay-v1.0.1/Relay.zip",
-    "IconUrl": "https://raw.githubusercontent.com/akzios/ffxiv-plugins/main/images/relay/icon.png"
-  },
-  {
-    "Author": "Akzios",
     "Name": "Prospect",
     "InternalName": "Prospect",
     "AssemblyVersion": "1.0.24.0",
@@ -114,5 +88,31 @@
     "DownloadLinkUpdate": "https://github.com/akzios/ffxiv-plugins/releases/download/foresight-v1.8.0/Foresight.zip",
     "DownloadLinkTesting": "https://github.com/akzios/ffxiv-plugins/releases/download/foresight-v1.8.0/Foresight.zip",
     "IconUrl": "https://raw.githubusercontent.com/akzios/ffxiv-plugins/main/images/foresight/icon.png"
+  },
+  {
+    "Author": "Akzios",
+    "Name": "Relay",
+    "InternalName": "Relay",
+    "AssemblyVersion": "1.1.0.0",
+    "Description": "Relay is the in-game chat window, rebuilt in the Prism look with Discord beside it. Based on Chat 2 (by Infi and Anna).\n\n- Tabs, filters, colours and fonts as in Chat 2; your Chat 2 settings are imported on first start\n- Tell suggestions as you type /t\n- A Discord tab with your direct messages and channels: history, formatting, pictures, emotes, reactions and replies\n- Notifications for tells, mentions and Discord messages, with Reply\n- Any tab can be split into its own window",
+    "Punchline": "Your chat, in one place.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "Chat",
+      "UI",
+      "Discord"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadPriority": 0,
+    "AcceptsFeedback": false,
+    "RepoUrl": "https://github.com/akzios/ffxiv-plugins",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "LastUpdate": 1797707849,
+    "DownloadLinkInstall": "https://github.com/akzios/ffxiv-plugins/releases/download/relay-v1.1.0/Relay.zip",
+    "DownloadLinkUpdate": "https://github.com/akzios/ffxiv-plugins/releases/download/relay-v1.1.0/Relay.zip",
+    "DownloadLinkTesting": "https://github.com/akzios/ffxiv-plugins/releases/download/relay-v1.1.0/Relay.zip",
+    "IconUrl": "https://raw.githubusercontent.com/akzios/ffxiv-plugins/main/images/relay/icon.png"
   }
 ]
